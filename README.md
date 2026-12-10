@@ -13,10 +13,12 @@ z vlastního datasetu sestaveného z otevřených realtime dat PID (Golemio API)
 
 ## Sběr dat
 Sběr běží v **GitHub Actions** (karta *Actions* → *Sběr dat PID*), nezávisle na počítači.
-Každých ~5–15 minut stáhne realtime feed PID a nové průjezdy commitne do `data/raw/`.
+Jeden běh trvá ~5 h 20 min: každé 2 minuty stáhne realtime feed PID a zhruba každých 10 minut
+commitne nové průjezdy do `data/raw/`. Na konci sám spustí další běh, takže sběr je nepřetržitý.
+Hodinový plán (cron) je jen pojistka, kdyby se řetěz přerušil.
 Paměť už uložených průjezdů je v cache Actions (aby se data neukládala dvakrát).
 
-- Zastavení: karta *Actions* → *Sběr dat PID* → `⋯` → *Disable workflow*.
+- Zastavení: karta *Actions* → *Sběr dat PID* → `⋯` → *Disable workflow* a zrušit běžící běh (*Cancel run*).
 - Ruční spuštění: tamtéž *Run workflow*.
 - Lokální stažení nových dat: `git pull`.
 
