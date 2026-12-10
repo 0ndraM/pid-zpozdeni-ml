@@ -1,12 +1,22 @@
 name: Sběr dat PID
 
+# Jeden běh sbírá data ~5 h 20 min (každé 2 minuty jedno stažení, průběžné commity)
+# a na konci sám spustí další běh -> nepřetržitý sběr.
+# Plánovač GitHubu (cron) je nespolehlivý, slouží jen jako pojistka: kdyby se řetěz
+# přerušil, hodinový běh ho znovu nastartuje. Díky "concurrency" nikdy neběží dva sběry naráz.
 on:
   schedule:
-    - cron: "2-59/5 * * * *"  # :02, :07, ... (mimo nejvytíženější celé pětiminutovky); reálně cca 5–15 min
-  workflow_dispatch:         # ruční spuštění z karty Actions
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      delka:
+        description: "Délka běhu v sekundách (výchozí 5 h 20 min)"
+        required: false
+        default: "19200"
 
 permissions:
-  contents: write
+  contents: write   # commit dat
+  actions: write    # spuštění dalšího běhu
 
 concurrency:
   group: sber-dat
@@ -14,11 +24,14 @@ concurrency:
 
 env:
   TZ: Europe/Prague          # názvy souborů a dny podle pražského času
+  DELKA_BEHU_S: ${{ inputs.delka || '19200' }}  # 5 h 20 min (limit jednoho jobu je 6 h)
+  INTERVAL_S: 120
+  COMMIT_KAZDYCH: 5          # commit po každých 5 staženích (~10 min)
 
 jobs:
   sber:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
 
@@ -35,7 +48,28 @@ jobs:
           key: stav-${{ github.run_id }}
           restore-keys: stav-
 
-      - run: python sber_dat.py --once
+      - name: Sběr dat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          uloz() {
+            git add data
+            git diff --cached --quiet && return 0
+            git commit -q -m "Data $(date '+%Y-%m-%d %H:%M')"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && return 0; sleep 10; done
+            echo "Push se nepovedl, zkusím to při dalším commitu"
+          }
+          konec=$((SECONDS + DELKA_BEHU_S))
+          n=0
+          while [ $SECONDS -lt $konec ]; do
+            start=$SECONDS
+            python sber_dat.py --once || true
+            n=$((n + 1))
+            if [ $((n % COMMIT_KAZDYCH)) -eq 0 ]; then uloz; fi
+            zbyva=$((INTERVAL_S - (SECONDS - start)))
+            if [ $zbyva -gt 0 ]; then sleep $zbyva; fi
+          done
+          uloz
 
       - uses: actions/cache/save@v4
         if: always()
@@ -43,11 +77,8 @@ jobs:
           path: state
           key: stav-${{ github.run_id }}
 
-      - name: Uložit data do repozitáře
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
-          git add data
-          if git diff --cached --quiet; then echo "Žádná nová data"; exit 0; fi
-          git commit -q -m "Data $(date '+%Y-%m-%d %H:%M')"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+      - name: Spustit další běh
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run sber.yml --repo "${{ github.repository }}" --ref main
