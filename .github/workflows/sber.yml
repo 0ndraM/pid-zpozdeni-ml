@@ -1,0 +1,53 @@
+name: Sběr dat PID
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # GitHub spouští s mírným zpožděním, reálně cca každých 5–15 min
+  workflow_dispatch:         # ruční spuštění z karty Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sber-dat
+  cancel-in-progress: false
+
+env:
+  TZ: Europe/Prague          # názvy souborů a dny podle pražského času
+
+jobs:
+  sber:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install gtfs-realtime-bindings requests
+
+      # paměť už uložených průjezdů (není v gitu, aby se historie nenafukovala)
+      - uses: actions/cache/restore@v4
+        with:
+          path: state
+          key: stav-${{ github.run_id }}
+          restore-keys: stav-
+
+      - run: python sber_dat.py --once
+
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: state
+          key: stav-${{ github.run_id }}
+
+      - name: Uložit data do repozitáře
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Žádná nová data"; exit 0; fi
+          git commit -q -m "Data $(date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

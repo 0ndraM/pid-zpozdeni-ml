@@ -1,0 +1,10 @@
+gtfs-realtime-bindings
+requests
+pandas
+numpy
+scikit-learn>=1.4
+scipy
+matplotlib
+holidays
+gdown
+jupyter
