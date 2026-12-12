@@ -717,7 +717,6 @@ L1761,99,MHD 1,"MHD Benešov ORANŽOVÁ Albert - Nezvalova - Terminál - U Náho
 L1762,99,MHD 2,"MHD Benešov ZELENÁ MŠ Úsměv - Terminál - Černoleská - Mariánovice",3,,007DA8,FFFFFF,0,0,0
 L1763,99,MHD 3,"MHD Benešov MODRÁ Buková Lhota - Pomněnice - Purkyňova - Terminál - Masarykovo náměstí ",3,,007DA8,FFFFFF,0,0,0
 L1764,99,MHD 4,"MHD Benešov RŮŽOVÁ MŠ Úsměv - Terminál - U Náhonu",3,,007DA8,FFFFFF,0,0,0
-L1765,99,MHD 5,"MHD Benešov ŽLUTÁ Terminál - Křižíkova",3,,007DA8,FFFFFF,0,0,0
 L1766,99,MHD 6,"MHD Benešov ČERVENÁ Terminál - Konopiště, Růžová zahrada",3,,007DA8,FFFFFF,0,0,0
 L1781,99,MHD 1,"MHD Kolín 1 Zibohlavy-nemocnice-Benešova-nám. Republiky-nádraží-Strojírny-Sendražice",3,,007DA8,FFFFFF,0,0,0
 L1782,99,MHD 2,"MHD Kolín 2 Štítary-Benešova-nám. Republiky-nádraží-Šťáralka",3,,007DA8,FFFFFF,0,0,0
