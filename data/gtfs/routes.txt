@@ -333,7 +333,7 @@ L395,99,395,"Praha,Smíchovské nádraží - Dobříš - Příbram",3,"https://p
 L396,99,396,"Praha,Nádraží Satalice - Jenštejn - Praha,Vinoř - Přezletice",3,"https://pid.cz/linka/396",007DA8,FFFFFF,0,1,0
 L398,99,398,"Praha,Černý Most - Poděbrady",3,"https://pid.cz/linka/398",007DA8,FFFFFF,0,1,0
 L399,99,399,"Praha,Nádraží Veleslavín - Kladno",3,"https://pid.cz/linka/399",007DA8,FFFFFF,0,1,0
-L400,99,400,"Praha,Střížkov - Mělník - Česká Lípa - Nový Bor - Varnsdorf - Rumburk",3,"https://pid.cz/linka/400",007DA8,FFFFFF,0,1,0
+L400,99,400,"Praha,Letňany - Mělník - Česká Lípa - Nový Bor - Varnsdorf - Rumburk",3,"https://pid.cz/linka/400",007DA8,FFFFFF,0,1,0
 L401,99,401,"Pelhřimov – Červená Řečice - Čechtice – Praha,Roztyly",3,"https://pid.cz/linka/401",007DA8,FFFFFF,0,1,0
 L402,99,402,"Praha,Roztyly - Zruč nad Sázavou - Čáslav",3,"https://pid.cz/linka/402",007DA8,FFFFFF,0,1,0
 L403,99,403,"Praha,Černý Most - Dobrovice - Dolní Bousov",3,"https://pid.cz/linka/403",007DA8,FFFFFF,0,1,0
@@ -640,7 +640,7 @@ L742,99,742,"Čáslav - Zbýšov - Třebětín - Ledeč nad Sázavou",3,"https:/
 L743,99,743,"Čáslav - Kluky - Paběnice - Petrovice I",3,"https://pid.cz/linka/743",007DA8,FFFFFF,0,1,0
 L746,99,746,"Čáslav - Malešov - Chlístovice - Uhlířské Janovice",3,"https://pid.cz/linka/746",007DA8,FFFFFF,0,1,0
 L747,99,747,"Mělník - Byšice - Všetaty - Konětopy - Křenek",3,"https://pid.cz/linka/747",007DA8,FFFFFF,0,1,0
-L748,99,748,"Bratřínov - Mníšek pod Brdy - Řitka",3,"https://pid.cz/linka/748",007DA8,FFFFFF,0,1,0
+L748,99,748,"Bratřínov - Mníšek pod Brdy",3,"https://pid.cz/linka/748",007DA8,FFFFFF,0,1,0
 L749,99,749,"Čáslav - Zbýšov - Petrovice I",3,"https://pid.cz/linka/749",007DA8,FFFFFF,0,1,0
 L750,99,750,"Benešov - Louňovice pod Blaníkem - Kamberk",3,"https://pid.cz/linka/750",007DA8,FFFFFF,0,1,0
 L751,99,751,"Řevnice - Mořina",3,"https://pid.cz/linka/751",007DA8,FFFFFF,0,1,0
@@ -684,7 +684,7 @@ L791,99,791,"Benešov - Český Šternberk - Uhlířské Janovice",3,"https://pi
 L792,99,792,"Vlašim - Vracovice - Rataje",3,"https://pid.cz/linka/792",007DA8,FFFFFF,0,1,0
 L794,99,794,"Vlašim - Trhový Štěpánov - Kácov",3,"https://pid.cz/linka/794",007DA8,FFFFFF,0,1,0
 L795,99,795,"Vlašim - Zruč nad Sázavou",3,"https://pid.cz/linka/795",007DA8,FFFFFF,0,1,0
-L796,99,796,"Benešov - Soběhrdy - Čerčany - Pyšely",3,"https://pid.cz/linka/796",007DA8,FFFFFF,0,1,0
+L796,99,796,"Benešov - Soběhrdy - Čerčany - Pyšely - Pětihosty",3,"https://pid.cz/linka/796",007DA8,FFFFFF,0,1,0
 L798,99,798,"Benešov - Čakov - Ostředek - Sázava",3,"https://pid.cz/linka/798",007DA8,FFFFFF,0,1,0
 L799,99,799,"Vlašim - Chotýšany - Struhařov - Benešov",3,"https://pid.cz/linka/799",007DA8,FFFFFF,0,1,0
 L903,99,903,"Březiněves - Královice",3,"https://pid.cz/linka/903",007DA8,FFFFFF,1,0,0
@@ -716,17 +716,16 @@ L1737,99,MHD 9,"Olivovna - Obchodní",3,,007DA8,FFFFFF,0,0,0
 L1761,99,MHD 1,"MHD Benešov ORANŽOVÁ Albert - Nezvalova - Terminál - U Náhonu",3,,007DA8,FFFFFF,0,0,0
 L1762,99,MHD 2,"MHD Benešov ZELENÁ MŠ Úsměv - Terminál - Černoleská - Mariánovice",3,,007DA8,FFFFFF,0,0,0
 L1763,99,MHD 3,"MHD Benešov MODRÁ Buková Lhota - Pomněnice - Purkyňova - Terminál - Masarykovo náměstí ",3,,007DA8,FFFFFF,0,0,0
-L1764,99,MHD 4,"MHD Benešov RŮŽOVÁ MŠ Úsměv - Terminál - U Náhonu",3,,007DA8,FFFFFF,0,0,0
-L1766,99,MHD 6,"MHD Benešov ČERVENÁ Terminál - Konopiště, Růžová zahrada",3,,007DA8,FFFFFF,0,0,0
-L1781,99,MHD 1,"MHD Kolín 1 Zibohlavy-nemocnice-Benešova-nám. Republiky-nádraží-Strojírny-Sendražice",3,,007DA8,FFFFFF,0,0,0
-L1782,99,MHD 2,"MHD Kolín 2 Štítary-Benešova-nám. Republiky-nádraží-Šťáralka",3,,007DA8,FFFFFF,0,0,0
-L1783,99,MHD 3,"MHD Kolín 3 U Vodárny–Masarykova–Polepská–nádraží–Zimní stadion                     ",3,,007DA8,FFFFFF,0,0,0
-L1784,99,MHD 4,"MHD Kolín 4 Tesco-Masarykova-nádraží-Vinice-Retailpark Ovčáry",3,,007DA8,FFFFFF,0,0,0
-L1785,99,MHD 5,"MHD Kolín 5 Polepy-Jateční-Sadová-Třídvorská-Vinice",3,,007DA8,FFFFFF,0,0,0
-L1786,99,MHD 6,"MHD Kolín 6 Tesco-Masarykova-nádraží-PZKO-TOYOTA",3,,007DA8,FFFFFF,0,0,0
-L1787,99,MHD 7,"MHD Kolín 7 U Vodárny-nádraží-PZKO-TOYOTA",3,,007DA8,FFFFFF,0,0,0
-L1788,99,MHD 8,"MHD Kolín 8 Karlovo náměstí-nádraží-Karlovo náměstí",3,,007DA8,FFFFFF,0,0,0
-L1789,99,MHD 9,"MHD Kolín 9 Štítary–gymnázium–nádraží–Divadlo–Veltruby-PZKO-Toyota",3,,007DA8,FFFFFF,0,0,0
+L1764,99,MHD 4,"MHD Benešov RŮŽOVÁ Terminál - Konopiště,informační centrum",3,,007DA8,FFFFFF,0,0,0
+L1781,99,MHD 1,"MHD Kolín 1 Zibohlavy - Zásmucká - Nádraží - Sendražice",3,,007DA8,FFFFFF,0,0,0
+L1782,99,MHD 2,"MHD Kolín 2 Štítary - Nádraží - Šťáralka",3,,007DA8,FFFFFF,0,0,0
+L1783,99,MHD 3,"MHD Kolín 3 U Vodárny - Nádraží - Zimní stadion               ",3,,007DA8,FFFFFF,0,0,0
+L1784,99,MHD 4,"MHD Kolín 4 V Kasárnách - Nádraží - Vinice - Retailpark Ovčáry",3,,007DA8,FFFFFF,0,0,0
+L1785,99,MHD 5,"MHD Kolín 5 Polepy - Na Patnácti kopách - Nádraží - Zálabská lékárna - Vinice",3,,007DA8,FFFFFF,0,0,0
+L1786,99,MHD 6,"MHD Kolín 6 V Kasárnách - Nádraží - PZKO-TOYOTA ",3,,007DA8,FFFFFF,0,0,0
+L1787,99,MHD 7,"MHD Kolín 7 U Vodárny - Nádraží - PZKO-TOYOTA ",3,,007DA8,FFFFFF,0,0,0
+L1788,99,MHD 8,"MHD Kolín 8 Karlovo náměstí - Nádraží - U Vodárny - Karlovo náměstí",3,,007DA8,FFFFFF,0,0,0
+L1789,99,MHD 9,"MHD Kolín 9 Štítary - U Vodárny - Nádraží - Spálenka - Veltruby - PZKO-TOYOTA",3,,007DA8,FFFFFF,0,0,0
 L1791,99,MHD 1,"MHD Klatovy, Městské lázně - Terminál - nám. Míru - Luby",3,,007DA8,FFFFFF,0,0,0
 L1792,99,MHD 2,"MHD Klatovy, Terminál - nádraží - nám. Míru - sídliště na Plánické ul.",3,,007DA8,FFFFFF,0,0,0
 L1801,99,P1,"Sedlec - Zámky",4,"https://pid.cz/linka/P1",00B3CB,000000,0,0,0
@@ -787,7 +786,6 @@ L1012,99,S12,"Poříčany - Nymburk",2,"https://pid.cz/linka/S12",251E62,FFFFFF,
 L1018,99,S18,"Kolín - Ledečko - Sázava",2,"https://pid.cz/linka/S18",251E62,FFFFFF,0,1,0
 L1020,99,S20,"Kolín - Kutná Hora - Čáslav - Světlá nad Sázavou",2,"https://pid.cz/linka/S20",251E62,FFFFFF,0,1,0
 L1021,99,S21,"Nymburk - Jičín",2,"https://pid.cz/linka/S21",251E62,FFFFFF,0,1,0
-L1022,99,S22,"Praha - Lysá nad Labem - Milovice",2,"https://pid.cz/linka/S22",251E62,FFFFFF,0,1,0
 L1023,99,S23,"Čelákovice - Brandýs nad Labem - Neratovice",2,"https://pid.cz/linka/S23",251E62,FFFFFF,0,1,0
 L1027,99,S27,"Čáslav - Třemošnice",2,"https://pid.cz/linka/S27",251E62,FFFFFF,0,1,0
 L1028,99,S28,"Kutná Hora - Zruč nad Sázavou",2,"https://pid.cz/linka/S28",251E62,FFFFFF,0,1,0
