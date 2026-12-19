@@ -6,7 +6,7 @@ L1,99,1,"Sídliště Petřiny - Výstaviště",0,"https://pid.cz/linka/1",7A0603
 L2,99,2,"Sídliště Petřiny - Náměstí Bratří Synků",0,"https://pid.cz/linka/2",7A0603,FFFFFF,0,0,0
 L3,99,3,"Březiněveská - Nádraží Braník - Sídliště Modřany",0,"https://pid.cz/linka/3",7A0603,FFFFFF,0,0,0
 L4,99,4,"Radlická - Čechovo náměstí",0,"https://pid.cz/linka/4",7A0603,FFFFFF,0,0,0
-L5,99,5,"Slivenec - Vozovna Žižkov",0,"https://pid.cz/linka/5",7A0603,FFFFFF,0,0,0
+L5,99,5,"Slivenec - Nádraží Holešovice",0,"https://pid.cz/linka/5",7A0603,FFFFFF,0,0,0
 L6,99,6,"Nádraží Holešovice - Kubánské náměstí",0,"https://pid.cz/linka/6",7A0603,FFFFFF,0,0,0
 L7,99,7,"Kotlářka - Lehovec",0,"https://pid.cz/linka/7",7A0603,FFFFFF,0,0,0
 L8,99,8,"Nádraží Podbaba - Starý Hloubětín",0,"https://pid.cz/linka/8",7A0603,FFFFFF,0,0,0
@@ -29,10 +29,9 @@ L25,99,25,"Bílá Hora - Výstaviště",0,"https://pid.cz/linka/25",7A0603,FFFFF
 L26,99,26,"Dědina  - Nádraží Hostivař",0,"https://pid.cz/linka/26",7A0603,FFFFFF,0,0,0
 L30,99,30,"Sídliště Ďáblice - Spojovací  ",0,"https://pid.cz/linka/30",7A0603,FFFFFF,0,0,0
 L31,99,31,"Vysočanská - Spojovací",0,"https://pid.cz/linka/31",7A0603,FFFFFF,0,0,0
-L35,99,35,"Vozovna Žižkov - Václavské náměstí",0,"https://pid.cz/linka/35",7A0603,FFFFFF,0,0,0
+L35,99,35,"Bílá Labuť - Vozovna Žižkov",0,"https://pid.cz/linka/35",7A0603,FFFFFF,0,0,0
 L37,99,37,"Lehovec - Spojovací",0,"https://pid.cz/linka/37",7A0603,ED922E,0,0,1
 L49,99,LD,"Petřín LD - Újezd LD",7,"https://pid.cz/linka/LD",C9D022,000000,0,0,0
-L90,99,90,"Vozovna Kobylisy - Spojovací",0,"https://pid.cz/linka/90",7A0603,FFFFFF,1,0,0
 L91,99,91,"Divoká Šárka - Staré Strašnice",0,"https://pid.cz/linka/91",7A0603,FFFFFF,1,0,0
 L92,99,92,"Levského - Lehovec",0,"https://pid.cz/linka/92",7A0603,FFFFFF,1,0,0
 L93,99,93,"Sídliště Ďáblice - Vozovna Pankrác",0,"https://pid.cz/linka/93",7A0603,FFFFFF,1,0,0
@@ -156,7 +155,6 @@ L259,99,259,"Hostavice - Bazén Hloubětín",3,"https://pid.cz/linka/259",007DA8
 L260,99,260,"Bílá Hora - Na Okraji",3,"https://pid.cz/linka/260",007DA8,FFFFFF,0,0,0
 L261,99,261,"Sídliště Zbraslav - Velká Chuchle",3,"https://pid.cz/linka/261",007DA8,FFFFFF,0,0,0
 L262,99,262,"Sídliště Rohožník - Sídliště Horní Počernice",3,"https://pid.cz/linka/262",007DA8,FFFFFF,0,0,0
-L263,99,263,"Na Pískách - Průhonský háj",3,"https://pid.cz/linka/263",007DA8,FFFFFF,0,0,0
 L265,99,265,"Stadion Strahov - Weberova",3,"https://pid.cz/linka/265",007DA8,FFFFFF,0,0,0
 L266,99,266,"Nové Butovice - Zadní Kopanina",3,"https://pid.cz/linka/266",007DA8,FFFFFF,0,0,0
 L267,99,267,"Habrová - Olšanské náměstí",3,"https://pid.cz/linka/267",007DA8,FFFFFF,0,0,0
@@ -189,8 +187,6 @@ L411,99,411,"Praha,Kobylisy - Zdiby,Holosmetky/Brnky",3,"https://pid.cz/linka/41
 L809,99,X9,,3,"https://pid.cz/linka/X9",007DA8,ED922E,0,0,1
 L825,99,X25,"Palmovka - Libeňský most - Palmovka",3,"https://pid.cz/linka/X25",007DA8,ED922E,0,0,1
 L894,99,X94,"Palmovka - Tusarova - Palmovka",3,"https://pid.cz/linka/X94",007DA8,ED922E,1,0,1
-L895,99,X95,,3,"https://pid.cz/linka/X95",007DA8,ED922E,1,0,1
-L898,99,X98,,3,"https://pid.cz/linka/X98",007DA8,ED922E,1,0,1
 L901,99,901,"Anděl - Skalka",3,"https://pid.cz/linka/901",007DA8,FFFFFF,1,0,0
 L902,99,902,"Lysolaje - Řeporyjské náměstí - Třebonice",3,"https://pid.cz/linka/902",007DA8,FFFFFF,1,0,0
 L904,99,904,"Sídliště Řepy - Sídliště Písnice",3,"https://pid.cz/linka/904",007DA8,FFFFFF,1,0,0
@@ -223,7 +219,7 @@ L186,99,186,"Černý Most - Nádraží Satalice - Vinoř",3,"https://pid.cz/link
 L194,99,194,"Florenc - Nemocnice pod Petřínem",3,"https://pid.cz/linka/194",007DA8,FFFFFF,0,0,0
 L203,99,203,"Poliklinika Budějovická - Háje",3,"https://pid.cz/linka/203",007DA8,FFFFFF,0,0,0
 L204,99,204,"Stavební zóna Horní Počernice - Sídliště Petrovice",3,"https://pid.cz/linka/204",007DA8,FFFFFF,0,0,0
-L206,99,206,"Bazén Hloubětín - Dolní Počernice",3,"https://pid.cz/linka/206",007DA8,FFFFFF,0,0,0
+L206,99,206,"Kbelská/Starý Hloubětín - Dolní Počernice",3,"https://pid.cz/linka/206",007DA8,FFFFFF,0,0,0
 L208,99,208,"Depo Hostivař - Obchodní centrum Štěrboholy - Vinice Dolní Počernice",3,"https://pid.cz/linka/208",007DA8,FFFFFF,0,0,0
 L209,99,209,"Letňany - Ve Žlíbku - Nádraží Uhříněves",3,"https://pid.cz/linka/209",007DA8,FFFFFF,0,0,0
 L210,99,210,"Nádraží Klánovice - Blatov sever",3,"https://pid.cz/linka/210",007DA8,FFFFFF,0,0,0
