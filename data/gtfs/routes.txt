@@ -27,10 +27,8 @@ L23,99,23,"Královka - Bílá Labuť",0,"https://pid.cz/linka/23",7A0603,FFFFFF,
 L24,99,24,"Vozovna Kobylisy - Spořilov",0,"https://pid.cz/linka/24",7A0603,FFFFFF,0,0,0
 L25,99,25,"Bílá Hora - Výstaviště",0,"https://pid.cz/linka/25",7A0603,FFFFFF,0,0,0
 L26,99,26,"Dědina  - Nádraží Hostivař",0,"https://pid.cz/linka/26",7A0603,FFFFFF,0,0,0
-L30,99,30,"Sídliště Ďáblice - Spojovací  ",0,"https://pid.cz/linka/30",7A0603,FFFFFF,0,0,0
 L31,99,31,"Vysočanská - Spojovací",0,"https://pid.cz/linka/31",7A0603,FFFFFF,0,0,0
 L35,99,35,"Bílá Labuť - Vozovna Žižkov",0,"https://pid.cz/linka/35",7A0603,FFFFFF,0,0,0
-L37,99,37,"Lehovec - Spojovací",0,"https://pid.cz/linka/37",7A0603,ED922E,0,0,1
 L49,99,LD,"Petřín LD - Újezd LD",7,"https://pid.cz/linka/LD",C9D022,000000,0,0,0
 L91,99,91,"Divoká Šárka - Staré Strašnice",0,"https://pid.cz/linka/91",7A0603,FFFFFF,1,0,0
 L92,99,92,"Levského - Lehovec",0,"https://pid.cz/linka/92",7A0603,FFFFFF,1,0,0
@@ -184,7 +182,6 @@ L373,99,373,"Praha,Kobylisy - Veliká Ves",3,"https://pid.cz/linka/373",007DA8,F
 L378,99,378,"Praha,Letňany - Radonice, Spojovací",3,"https://pid.cz/linka/378",007DA8,FFFFFF,0,1,0
 L397,99,397,"Praha,Opatov - Modletice",3,"https://pid.cz/linka/397",007DA8,FFFFFF,0,1,0
 L411,99,411,"Praha,Kobylisy - Zdiby,Holosmetky/Brnky",3,"https://pid.cz/linka/411",007DA8,FFFFFF,0,1,0
-L809,99,X9,,3,"https://pid.cz/linka/X9",007DA8,ED922E,0,0,1
 L825,99,X25,"Palmovka - Libeňský most - Palmovka",3,"https://pid.cz/linka/X25",007DA8,ED922E,0,0,1
 L894,99,X94,"Palmovka - Tusarova - Palmovka",3,"https://pid.cz/linka/X94",007DA8,ED922E,1,0,1
 L901,99,901,"Anděl - Skalka",3,"https://pid.cz/linka/901",007DA8,FFFFFF,1,0,0
@@ -202,6 +199,7 @@ L913,99,913,"Dolní Chabry - Točná",3,"https://pid.cz/linka/913",007DA8,FFFFFF
 L914,99,914,"Smíchovské nádraží - Vinoř",3,"https://pid.cz/linka/914",007DA8,FFFFFF,1,0,0
 L915,99,915,"Cukrovar Čakovice - Miškovice",3,"https://pid.cz/linka/915",007DA8,FFFFFF,1,0,0
 L958,99,958,"Praha,Kobylisy - Odolena Voda",3,"https://pid.cz/linka/958",007DA8,FFFFFF,1,1,0
+L2101,99,XS1,"Poříčany,žel.st. - Kolín,nádraží",3,"https://pid.cz/linka/XS1",007DA8,ED922E,0,1,1
 L2102,99,XS2,"Velký Osek,Žel.st. - Kolín,Nádraží",3,"https://pid.cz/linka/XS2",007DA8,ED922E,0,1,1
 L2201,99,XS1,"Úvaly,Žel.st. - Český Brod,Žel.st.",3,"https://pid.cz/linka/XS1",007DA8,ED922E,0,1,1
 L103,99,103,"Ládví - Ďáblice - Březiněves",3,"https://pid.cz/linka/103",007DA8,FFFFFF,0,0,0
@@ -699,9 +697,7 @@ L960,99,960,"Praha,Budějovická - Březová-Oleško",3,"https://pid.cz/linka/96
 L961,99,961,"Praha,Smíchovské nádraží - Mníšek pod Brdy - Dobříš",3,"https://pid.cz/linka/961",007DA8,FFFFFF,1,1,0
 L962,99,962,"Praha,Slivenec - Jinočany",3,"https://pid.cz/linka/962",007DA8,FFFFFF,1,1,0
 L963,99,963,"Praha,Třebenická - Mělník,Mlazice",3,"https://pid.cz/linka/963",007DA8,FFFFFF,1,1,0
-L1703,99,BB2,"Budějovická - Filadelfie - Budějovická",3,"https://pid.cz/linka/BB2",007DA8,FFFFFF,0,0,0
 L1716,99,IKEA,"Černý Most - Ikea Černý Most - Černý Most",3,"https://pid.cz/linka/IKEA",007DA8,FFFFFF,0,0,0
-L1723,99,BB1,"(BB1) Budějovická - Delta",3,"https://pid.cz/linka/BB1",007DA8,FFFFFF,0,0,0
 L1731,99,MHD 1,"Oáza/Kuří - Strašín",3,,007DA8,FFFFFF,0,0,0
 L1732,99,MHD 2,"Strašín,Pastelkov - Oáza",3,,007DA8,FFFFFF,0,0,0
 L1733,99,MHD 3,"Jažlovice - Pacov",3,,007DA8,FFFFFF,0,0,0
