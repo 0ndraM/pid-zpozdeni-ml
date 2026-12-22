@@ -201,7 +201,6 @@ L915,99,915,"Cukrovar Čakovice - Miškovice",3,"https://pid.cz/linka/915",007DA
 L958,99,958,"Praha,Kobylisy - Odolena Voda",3,"https://pid.cz/linka/958",007DA8,FFFFFF,1,1,0
 L2101,99,XS1,"Poříčany,žel.st. - Kolín,nádraží",3,"https://pid.cz/linka/XS1",007DA8,ED922E,0,1,1
 L2102,99,XS2,"Velký Osek,Žel.st. - Kolín,Nádraží",3,"https://pid.cz/linka/XS2",007DA8,ED922E,0,1,1
-L2201,99,XS1,"Úvaly,Žel.st. - Český Brod,Žel.st.",3,"https://pid.cz/linka/XS1",007DA8,ED922E,0,1,1
 L103,99,103,"Ládví - Ďáblice - Březiněves",3,"https://pid.cz/linka/103",007DA8,FFFFFF,0,0,0
 L110,99,110,"Třeboradický hřbitov - Hloubětín",3,"https://pid.cz/linka/110",007DA8,FFFFFF,0,0,0
 L115,99,115,"Chodov - Městský archiv Chodovec - Chodov",3,"https://pid.cz/linka/115",007DA8,FFFFFF,0,0,0
@@ -348,6 +347,7 @@ L418,99,418,"Praha,Stodůlky - Jinočany",3,"https://pid.cz/linka/418",007DA8,FF
 L419,99,419,"Praha,Sídliště Radotín - Karlík",3,"https://pid.cz/linka/419",007DA8,FFFFFF,0,1,0
 L420,99,420,"Praha,Smíchovské nádraží - Milevsko",3,"https://pid.cz/linka/420",007DA8,FFFFFF,0,1,0
 L423,99,423,"Praha,Prosek - Mšené-lázně",3,"https://pid.cz/linka/423",007DA8,FFFFFF,0,1,0
+L424,99,424,"Praha,Bílá Hora - Chýně - Drahelčice",3,"https://pid.cz/linka/424",007DA8,FFFFFF,0,1,0
 L425,99,425,"Praha,Černý Most - Městec Králové - Trutnov - Pec pod Sněžkou",3,"https://pid.cz/linka/425",007DA8,FFFFFF,0,1,0
 L426,99,426,"Praha,Roztyly - Benešov - Vlašim",3,"https://pid.cz/linka/426",007DA8,FFFFFF,0,1,0
 L427,99,427,"Mimoň - Ralsko - Mnichovo Hradiště - Mladá Boleslav",3,"https://pid.cz/linka/427",007DA8,FFFFFF,0,1,0
@@ -697,7 +697,9 @@ L960,99,960,"Praha,Budějovická - Březová-Oleško",3,"https://pid.cz/linka/96
 L961,99,961,"Praha,Smíchovské nádraží - Mníšek pod Brdy - Dobříš",3,"https://pid.cz/linka/961",007DA8,FFFFFF,1,1,0
 L962,99,962,"Praha,Slivenec - Jinočany",3,"https://pid.cz/linka/962",007DA8,FFFFFF,1,1,0
 L963,99,963,"Praha,Třebenická - Mělník,Mlazice",3,"https://pid.cz/linka/963",007DA8,FFFFFF,1,1,0
+L1703,99,BB2,"Budějovická - Filadelfie - Budějovická",3,"https://pid.cz/linka/BB2",007DA8,FFFFFF,0,0,0
 L1716,99,IKEA,"Černý Most - Ikea Černý Most - Černý Most",3,"https://pid.cz/linka/IKEA",007DA8,FFFFFF,0,0,0
+L1723,99,BB1,"(BB1) Budějovická - Delta",3,"https://pid.cz/linka/BB1",007DA8,FFFFFF,0,0,0
 L1731,99,MHD 1,"Oáza/Kuří - Strašín",3,,007DA8,FFFFFF,0,0,0
 L1732,99,MHD 2,"Strašín,Pastelkov - Oáza",3,,007DA8,FFFFFF,0,0,0
 L1733,99,MHD 3,"Jažlovice - Pacov",3,,007DA8,FFFFFF,0,0,0
