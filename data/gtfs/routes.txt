@@ -182,7 +182,9 @@ L373,99,373,"Praha,Kobylisy - Veliká Ves",3,"https://pid.cz/linka/373",007DA8,F
 L378,99,378,"Praha,Letňany - Radonice, Spojovací",3,"https://pid.cz/linka/378",007DA8,FFFFFF,0,1,0
 L397,99,397,"Praha,Opatov - Modletice",3,"https://pid.cz/linka/397",007DA8,FFFFFF,0,1,0
 L411,99,411,"Praha,Kobylisy - Zdiby,Holosmetky/Brnky",3,"https://pid.cz/linka/411",007DA8,FFFFFF,0,1,0
+L801,99,X1,,3,"https://pid.cz/linka/X1",007DA8,ED922E,0,0,1
 L825,99,X25,"Palmovka - Libeňský most - Palmovka",3,"https://pid.cz/linka/X25",007DA8,ED922E,0,0,1
+L891,99,X91,"Olšanské hřbitovy - Staré Strašnice",3,"https://pid.cz/linka/X91",007DA8,ED922E,1,0,1
 L894,99,X94,"Palmovka - Tusarova - Palmovka",3,"https://pid.cz/linka/X94",007DA8,ED922E,1,0,1
 L901,99,901,"Anděl - Skalka",3,"https://pid.cz/linka/901",007DA8,FFFFFF,1,0,0
 L902,99,902,"Lysolaje - Řeporyjské náměstí - Třebonice",3,"https://pid.cz/linka/902",007DA8,FFFFFF,1,0,0
