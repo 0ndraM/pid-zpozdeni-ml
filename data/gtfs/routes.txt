@@ -153,6 +153,7 @@ L259,99,259,"Hostavice - Bazén Hloubětín",3,"https://pid.cz/linka/259",007DA8
 L260,99,260,"Bílá Hora - Na Okraji",3,"https://pid.cz/linka/260",007DA8,FFFFFF,0,0,0
 L261,99,261,"Sídliště Zbraslav - Velká Chuchle",3,"https://pid.cz/linka/261",007DA8,FFFFFF,0,0,0
 L262,99,262,"Sídliště Rohožník - Sídliště Horní Počernice",3,"https://pid.cz/linka/262",007DA8,FFFFFF,0,0,0
+L263,99,263,"Na Pískách - Průhonský háj",3,"https://pid.cz/linka/263",007DA8,FFFFFF,0,0,0
 L265,99,265,"Stadion Strahov - Weberova",3,"https://pid.cz/linka/265",007DA8,FFFFFF,0,0,0
 L266,99,266,"Nové Butovice - Zadní Kopanina",3,"https://pid.cz/linka/266",007DA8,FFFFFF,0,0,0
 L267,99,267,"Habrová - Olšanské náměstí",3,"https://pid.cz/linka/267",007DA8,FFFFFF,0,0,0
@@ -203,6 +204,9 @@ L915,99,915,"Cukrovar Čakovice - Miškovice",3,"https://pid.cz/linka/915",007DA
 L958,99,958,"Praha,Kobylisy - Odolena Voda",3,"https://pid.cz/linka/958",007DA8,FFFFFF,1,1,0
 L2101,99,XS1,"Poříčany,žel.st. - Kolín,nádraží",3,"https://pid.cz/linka/XS1",007DA8,ED922E,0,1,1
 L2102,99,XS2,"Velký Osek,Žel.st. - Kolín,Nádraží",3,"https://pid.cz/linka/XS2",007DA8,ED922E,0,1,1
+L2141,99,XR41,"Kolín,nádraží - Kutná Hora,hl.n. - Čáslav,žel.st. (posila)",3,"https://pid.cz/linka/XR41",007DA8,ED922E,0,1,1
+L2203,99,XS3,"Neratovice,žel.st. - Praha,Nádraží Vysočany",3,"https://pid.cz/linka/XS3",007DA8,ED922E,0,1,1
+L2212,99,XS12,"Poříčany,žel.st. - Nymburk,hl.nádr.",3,"https://pid.cz/linka/XS12",007DA8,ED922E,0,1,1
 L103,99,103,"Ládví - Ďáblice - Březiněves",3,"https://pid.cz/linka/103",007DA8,FFFFFF,0,0,0
 L110,99,110,"Třeboradický hřbitov - Hloubětín",3,"https://pid.cz/linka/110",007DA8,FFFFFF,0,0,0
 L115,99,115,"Chodov - Městský archiv Chodovec - Chodov",3,"https://pid.cz/linka/115",007DA8,FFFFFF,0,0,0
