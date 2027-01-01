@@ -27,8 +27,8 @@ do stejného repozitáře.
 
 ## Spuštění notebooku
 ```bash
-git clone <adresa tohoto repozitáře>
-cd <složka>
+git clone https://github.com/0ndraM/pid-zpozdeni-ml.git
+cd pid-zpozdeni-ml
 python3 -m venv venv
 ./venv/bin/pip install -r requirements.txt
 ./venv/bin/jupyter notebook semestralni_prace_zpozdeni_MHD.ipynb
